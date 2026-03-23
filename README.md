@@ -1,40 +1,50 @@
-# Selenium Automation Framework (Java + TestNG)
+Selenium SDET Automation Framework
 
-## 📌 Overview
-This project is a Selenium-based automation framework built using Java and TestNG following the Page Object Model (POM) design pattern. It supports data-driven testing using TestNG DataProvider.
+A scalable automation framework built using Selenium WebDriver, Java, and TestNG following Page Object Model (POM) design. Supports data-driven testing using TestNG DataProvider.
 
-## 🚀 Tech Stack
+---
+
+Tech Stack
 - Java
 - Selenium WebDriver
 - TestNG
 - Maven
 
-## 🧱 Framework Design
-- BaseTest: Handles driver setup and teardown
-- Page Classes: Encapsulates UI elements and actions (POM)
-- Test Classes: Contains test logic
-- DataProvider: Enables data-driven testing
-- TestNG XML: Controls execution
+---
 
-## ✅ Features
-- Automated login functionality
-- Data-driven testing using DataProvider
-- Positive and negative test scenarios
-- Explicit wait handling
-- Clean and scalable framework
+Framework Design
+- BaseTest: Driver setup & teardown
+- Page Classes: Encapsulate UI elements (POM)
+- Test Classes: Test logic
+- DataProvider: Data-driven execution
+- TestNG XML: Suite execution control
 
-## ▶️ How to Run
+---
+
+Key Features
+- Page Object Model (POM)
+- Data-driven testing (TestNG DataProvider)
+- Explicit waits for stability
+- Positive & negative test scenarios
+
+---
+
+How to Run
 1. Clone the repository
 2. Open in IntelliJ
 3. Run `testng.xml`
 
-## 📊 Test Scenarios
+---
+
+Test Scenarios
 - Valid login
 - Invalid login
-- Multiple credential validation
+- Multiple credential testing
 
-## 🧠 Concepts Used
+---
+
+Concepts Used
 - Page Object Model (POM)
 - Explicit Waits
-- DataProvider (TestNG)
+- DataProvider
 - Assertions
